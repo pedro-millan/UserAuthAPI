@@ -16,22 +16,27 @@ Este proyecto es una **API REST básica** que creé usando por primera vez FastA
 
 ### 1️⃣ Clonar el repositorio
 git clone https://github.com/pedro-millan/UserAuthAPI userauthapi
+
 cd userauthapi
 
-2️⃣ Crear un entorno virtual
+### 2️⃣ Crear un entorno virtual
+
 python3 -m venv .venv
 
-3️⃣ Activar el entorno
-# En Mac / Linux
+### 3️⃣ Activar el entorno
+
+### En Mac / Linux
 source .venv/bin/activate
 
-# En Windows
+### En Windows
 .venv\Scripts\activate
 
-4️⃣ Instalar dependencias
+### 4️⃣ Instalar dependencias
+
 pip install -r requirements.txt
 
-▶️ Ejecutar el servidor
+## ▶️ Ejecutar el servidor
+
 uvicorn app.main:app --reload
 
 Esto levantará el servidor en:
@@ -42,10 +47,10 @@ Y podrás ver la documentación interactiva generada automáticamente por FastAP
 
 📘 http://127.0.0.1:8000/docs
 
-🔍 Endpoints disponibles
-Método	Ruta	        Descripción
-GET	/	        Devuelve un mensaje de bienvenida
-GET	/usuarios	Devuelve una lista de usuarios de ejemplo
+🔍 Endpoints disponibles:
+
+Método: GET | Ruta: / | Descripción: Devuelve un mensaje de bienvenida
+Método: GET | Ruta: /usuarios | Descripción: Devuelve una lista de usuarios de ejemplo
 
 Ejemplo de respuesta:
 
@@ -54,28 +59,20 @@ Ejemplo de respuesta:
   {"id": 2, "username": "Luis"}
 ]
 
-🧩 Estructura del proyecto
 
-userauthapi/
-│
-├── app/
-│   ├── __init__.py
-│   └── main.py
-│
-├── README.md
-└── requirements.txt
+### 💬 Notas
 
-💬 Notas
 Este mini-proyecto lo desarrollé como práctica introductoria antes de crear una API más completa con autenticación, base de datos y conexión a un frontend.
-
 Ha sido clave para aprender:
 
-Qué es un endpoint y cómo se declara con @app.get()
+- Qué es un endpoint y cómo se declara con @app.get()
 
-Cómo devolver datos JSON desde FastAPI
+- Cómo devolver datos JSON desde FastAPI
 
-Cómo levantar un servidor local con uvicorn
+- Cómo levantar un servidor local con uvicorn
 
-🧠 Autor
+### 🧠 Autor
+
 Pedro P. Millán
+
 📎 https://www.linkedin.com/in/pedro-pablo-millán-mompó-499a36377/
