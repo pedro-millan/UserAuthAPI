@@ -15,7 +15,7 @@ Este proyecto es una **API REST básica** que creé usando por primera vez FastA
 ## 🧱 Instalación y ejecución
 
 ### 1️⃣ Clonar el repositorio
-git clone https://github.com/pedro-millan/UserAuthAPI
+git clone https://github.com/pedro-millan/UserAuthAPI userauthapi
 cd userauthapi
 
 2️⃣ Crear un entorno virtual
