@@ -50,6 +50,7 @@ Y podrás ver la documentación interactiva generada automáticamente por FastAP
 🔍 Endpoints disponibles:
 
 Método: GET | Ruta: / | Descripción: Devuelve un mensaje de bienvenida
+
 Método: GET | Ruta: /usuarios | Descripción: Devuelve una lista de usuarios de ejemplo
 
 Ejemplo de respuesta:
